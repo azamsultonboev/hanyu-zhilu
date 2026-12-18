@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>汉语之路 — китайский для студентов</title>
+  <meta name="theme-color" content="#2A2346" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-city="air">
+  <div class="app">
+    <header class="top">
+      <div class="brand"><span class="brand-zh">汉语之路</span><span class="brand-ru" data-i18n>Путь китайского</span></div>
+      <button class="avatar" data-act="tab" data-tab="profile" aria-label="Профиль" data-i18n-label></button>
+    </header>
+    <main id="view" class="view"></main>
+  </div>
+
+  <nav class="tabbar" aria-label="Разделы" data-i18n-label>
+    <button data-act="tab" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h5v-6h4v6h5V10"/></svg><span data-i18n>Дом</span></button>
+    <button data-act="tab" data-tab="path"><svg viewBox="0 0 24 24"><path d="M5 20c0-6 14-4 14-10a4 4 0 0 0-8 0M5 20h.01M11 10h.01"/><circle cx="5" cy="20" r="1.6"/><circle cx="15" cy="6" r="1.6"/></svg><span data-i18n>Путь</span></button>
+    <button data-act="tab" data-tab="teacher"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H10l-5 4v-4H4zM8 10h8M8 13h5"/></svg><span data-i18n>Учитель</span></button>
+    <button data-act="tab" data-tab="practice"><svg viewBox="0 0 24 24"><path d="M14 4l6 6-9 9H5v-6zM12 6l6 6"/></svg><span data-i18n>Практика</span></button>
+    <button data-act="tab" data-tab="media"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg><span data-i18n>Медиа</span></button>
+  </nav>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-body" role="dialog" aria-modal="true">
+      <button class="sheet-close" data-act="close" aria-label="Закрыть" data-i18n-label>✕</button>
+      <div id="sheet-content"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3/dist/hanzi-writer.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/i18n-ui.js" defer></script>
+  <script src="js/i18n-content.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
